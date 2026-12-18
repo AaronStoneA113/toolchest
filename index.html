@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>ToolChest — Fast, Offline Browser Utilities</title>
+    <meta
+      name="description"
+      content="ToolChest is a curated collection of fast, 100% offline browser tools: OnlyPassport, OnlyFormPrep, OnlyExif, and OnlyUPI. Zero login, zero uploads, zero ads."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://toolchest.pages.dev/" />
+    <meta property="og:title" content="ToolChest — Fast, Offline Browser Utilities" />
+    <meta
+      property="og:description"
+      content="Single-purpose offline browser tools for passport photos, form prep, EXIF stripping, and UPI payment cards."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://toolchest.pages.dev/" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://img.buymeacoffee.com; font-src 'self'; connect-src 'self';"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='1.5' y='1.5' width='25' height='25' rx='7' fill='%231f1f1f' stroke='%23d4d2cf' stroke-width='1.5'/%3E%3Crect x='6' y='9' width='16' height='12' rx='2' fill='none' stroke='%23d4d2cf' stroke-width='1.8'/%3E%3Cpath d='M10 9V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2' fill='none' stroke='%23f59e0b' stroke-width='1.8'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css?v=7" />
+  </head>
+  <body>
+    <header class="topbar" id="topbar">
+      <div class="container topbar-inner">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">TC</span>
+          <span class="brand-name">ToolChest</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#orbit">How It Works</a>
+          <a href="#tools">Directory</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://roy-a13.pages.dev/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+          <a href="#tools" class="pill-cta pill-cta-sm">
+            <span>Open Chest</span>
+            <span class="pill-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Unique Architectural Split Hero with Interactive Preview Switcher -->
+      <section class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-split">
+          <div class="hero-copy">
+            <span class="hero-kicker">CLIENT-SIDE UTILITY SUITE</span>
+            <h1 class="hero-title">
+              Four Sharp Tools.<br />
+              Zero Server.
+            </h1>
+            <p class="hero-lead">
+              Built for everyday tasks that usually trap you behind signups, watermarks, or shady file uploads. Everything runs locally in your browser.
+            </p>
+            <div class="hero-actions">
+              <a href="#tools" class="pill-cta pill-cta-lg">
+                <span>Browse All Tools</span>
+                <span class="pill-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+              </a>
+              <div class="hero-specs">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                  Instant Canvas &amp; PDF
+                </span>
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  100% On-Device
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-stage">
+            <a href="https://onlypassport.pages.dev/" target="_blank" rel="noopener noreferrer" class="stage-frame" id="stageLink">
+              <div class="stage-viewport">
+                <div class="stage-track" id="stageTrack">
+                  <img src="assets/screens/onlypassport.jpg" width="1280" height="720" alt="OnlyPassport Studio preview" />
+                  <img src="assets/screens/onlyformprep.jpg" width="1280" height="720" alt="OnlyFormPrep Studio preview" />
+                  <img src="assets/screens/onlyexif.jpg" width="1280" height="720" alt="OnlyExif preview" />
+                  <img src="assets/screens/onlyupi.jpg" width="1280" height="720" alt="OnlyUPI preview" />
+                  <img src="assets/screens/onlypassport.jpg" width="1280" height="720" alt="" aria-hidden="true" />
+                </div>
+              </div>
+              <div class="stage-meta">
+                <div>
+                  <strong id="stageTitle">OnlyPassport Studio</strong>
+                  <span id="stageDesc">300 DPI passport &amp; visa print sheets</span>
+                </div>
+                <span class="pill-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scroll-Pinned Orbital Dial (Expand -> Rotate 01..04 -> Contract) -->
+      <section class="orbit-section" id="orbit">
+        <div class="orbit-backdrop" id="orbitBackdrop" aria-hidden="true"></div>
+        <div class="orbit-pin">
+          <div class="orbit-curtain" id="orbitCurtain">
+            <div class="container orbit-wrap" id="orbitWrap">
+              <div class="orbit-header">
+                <span class="eyebrow-light">ARCHITECTURE</span>
+                <h2>What If Everyday Tools Were...</h2>
+              </div>
+
+              <div class="orbit-stage">
+                <div class="orbit-arc" id="orbitArc">
+                  <button type="button" class="orbit-node active" data-orbit="0" style="--angle: -54deg"><span>01</span></button>
+                  <button type="button" class="orbit-node" data-orbit="1" style="--angle: -18deg"><span>02</span></button>
+                  <button type="button" class="orbit-node" data-orbit="2" style="--angle: 18deg"><span>03</span></button>
+                  <button type="button" class="orbit-node" data-orbit="3" style="--angle: 54deg"><span>04</span></button>
+                </div>
+                <div class="orbit-readout">
+                  <span class="orbit-index" id="orbitIdx">01 / 04</span>
+                  <h3 id="orbitTitle">Instant</h3>
+                  <p id="orbitCopy">No queues, no uploads, no waiting on a server. Drop a file or type a UPI ID and watch the output update live.</p>
+                </div>
+              </div>
+
+              <div class="orbit-pills" role="tablist" aria-label="Architecture pillars">
+                <button type="button" class="orbit-pill active" data-orbit="0">01 Instant</button>
+                <button type="button" class="orbit-pill" data-orbit="1">02 Private</button>
+                <button type="button" class="orbit-pill" data-orbit="2">03 Exact</button>
+                <button type="button" class="orbit-pill" data-orbit="3">04 Zero Cost</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sticky Split Warm-Stone Directory -->
+      <section class="tools-section" id="tools">
+        <div class="container directory-split">
+          <aside class="directory-sticky">
+            <span class="eyebrow">DIRECTORY · 04 LIVE TOOLS</span>
+            <h2 class="section-title">Everything in the Chest</h2>
+            <p class="dir-sub">
+              Pick a category or search by task—passport sheets, KB limits, EXIF stripping, or UPI standees.
+            </p>
+            <input
+              type="search"
+              id="toolSearch"
+              class="search-input"
+              placeholder="Search (passport, pdf, exif, upi)..."
+              aria-label="Search tools"
+            />
+            <div class="filter-pills" role="group" aria-label="Filter tools by category">
+              <button type="button" class="filter-btn active" data-cat="all">All (4)</button>
+              <button type="button" class="filter-btn" data-cat="images">Images &amp; Print</button>
+              <button type="button" class="filter-btn" data-cat="docs">Documents</button>
+              <button type="button" class="filter-btn" data-cat="privacy">Privacy</button>
+              <button type="button" class="filter-btn" data-cat="payments">Payments</button>
+            </div>
+          </aside>
+
+          <div class="tools-list" id="toolsGrid">
+            <article class="tool-row" data-cat="images" data-keywords="passport photo visa 300 dpi print a4 4x6 crop">
+              <div class="tool-shot">
+                <img src="assets/screens/onlypassport.jpg" width="1280" height="720" alt="OnlyPassport Studio preview" loading="lazy" />
+                <span class="shot-badge">300 DPI · PRINT</span>
+              </div>
+              <div class="tool-body">
+                <div class="tool-head">
+                  <h3>OnlyPassport</h3>
+                  <span class="tool-tag">Images</span>
+                </div>
+                <p>
+                  Offline passport and visa photo studio. Crop to exact country presets, clean backgrounds, and export 300 DPI 4×6 or A4 print sheets.
+                </p>
+                <div class="tool-actions">
+                  <a href="https://onlypassport.pages.dev/" target="_blank" rel="noopener noreferrer" class="pill-cta">
+                    <span>Launch Tool</span>
+                    <span class="pill-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+                  </a>
+                  <a href="https://github.com/AaronStoneA113/passport-photo-studio" target="_blank" rel="noopener noreferrer" class="text-link">Source</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tool-row" data-cat="docs images" data-keywords="form prep pdf compress kb resize image merge">
+              <div class="tool-shot">
+                <img src="assets/screens/onlyformprep.jpg" width="1280" height="720" alt="OnlyFormPrep Studio preview" loading="lazy" />
+                <span class="shot-badge">PDF + IMG</span>
+              </div>
+              <div class="tool-body">
+                <div class="tool-head">
+                  <h3>OnlyFormPrep</h3>
+                  <span class="tool-tag">Documents</span>
+                </div>
+                <p>
+                  Exam and portal prepper. Hit strict Min/Max KB targets, resize exact px/mm/cm dimensions, convert PDF pages, and merge documents offline.
+                </p>
+                <div class="tool-actions">
+                  <a href="https://onlyformprep.pages.dev/" target="_blank" rel="noopener noreferrer" class="pill-cta">
+                    <span>Launch Tool</span>
+                    <span class="pill-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+                  </a>
+                  <a href="https://github.com/AaronStoneA113/form-prep-studio" target="_blank" rel="noopener noreferrer" class="text-link">Source</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tool-row" data-cat="privacy images" data-keywords="exif gps metadata strip remove lossless jpeg png webp">
+              <div class="tool-shot">
+                <img src="assets/screens/onlyexif.jpg" width="1280" height="720" alt="OnlyExif metadata stripper preview" loading="lazy" />
+                <span class="shot-badge">LOSSLESS</span>
+              </div>
+              <div class="tool-body">
+                <div class="tool-head">
+                  <h3>OnlyExif</h3>
+                  <span class="tool-tag">Privacy</span>
+                </div>
+                <p>
+                  Inspect and losslessly strip EXIF, GPS coordinates, XMP, and camera metadata from JPEG, PNG, and WebP photos without re-encoding pixels.
+                </p>
+                <div class="tool-actions">
+                  <a href="https://onlyexif.pages.dev/" target="_blank" rel="noopener noreferrer" class="pill-cta">
+                    <span>Launch Tool</span>
+                    <span class="pill-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+                  </a>
+                  <a href="https://github.com/AaronStoneA113/onlyexif" target="_blank" rel="noopener noreferrer" class="text-link">Source</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tool-row" data-cat="payments" data-keywords="upi qr payment card standee a4 wifi url">
+              <div class="tool-shot">
+                <img src="assets/screens/onlyupi.jpg" width="1280" height="720" alt="OnlyUPI payment card generator preview" loading="lazy" />
+                <span class="shot-badge">NPCI · QR</span>
+              </div>
+              <div class="tool-body">
+                <div class="tool-head">
+                  <h3>OnlyUPI</h3>
+                  <span class="tool-tag">Payments</span>
+                </div>
+                <p>
+                  Generate clean UPI payment cards, fixed-amount QRs, A4/A5 counter standees, and Wi-Fi/URL cards offline with PNG, SVG, and PDF export.
+                </p>
+                <div class="tool-actions">
+                  <a href="https://onlyupi.pages.dev/" target="_blank" rel="noopener noreferrer" class="pill-cta">
+                    <span>Launch Tool</span>
+                    <span class="pill-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <p id="emptyState" class="empty-state" hidden>No tools match your filter.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dashed Architectural Quick Answers FAQ -->
+      <section class="faq-section" id="faq">
+        <div class="container faq-split">
+          <div class="faq-lead">
+            <span class="eyebrow">QUICK ANSWERS</span>
+            <h2 class="section-title">How ToolChest Works</h2>
+            <p class="dir-sub">
+              Every tool is a static web app running completely inside your browser tab.
+            </p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Are my photos, PDFs, or UPI IDs uploaded anywhere?</summary>
+              <p>No. All image cropping, PDF merging, EXIF stripping, and QR generation happens locally using browser APIs (Canvas, Web Workers, and client-side JS). Nothing leaves your device.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do I need an account or subscription?</summary>
+              <p>Never. Every tool opens directly into the workspace with zero signups, zero watermarks, and zero ads.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do OnlyUPI payment QR codes expire?</summary>
+              <p>No. OnlyUPI encodes standard static <code>upi://pay</code> payloads directly into the QR matrix without third-party redirect links, so your printed QR never expires.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I use these tools on mobile and tablets?</summary>
+              <p>Yes. Each tool adapts across phones, foldables, tablets, and desktop monitors, with touch-friendly controls and clipboard paste/drag-and-drop support.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <span>ToolChest · By <a href="https://roy-a13.pages.dev/" target="_blank" rel="noopener noreferrer">Abhishek Roy</a></span>
+          <details class="footer-details">
+            <summary>About ToolChest</summary>
+            <p>
+              ToolChest is the central directory for Abhishek Roy's offline browser utilities: OnlyPassport, OnlyFormPrep, OnlyExif, and OnlyUPI.
+            </p>
+          </details>
+        </div>
+
+        <div class="support-row">
+          <div class="smoke-wrap">
+            <div id="smokePopover" class="smoke-popover" role="dialog" aria-label="Buy me a smoke UPI QR" hidden>
+              <div class="popover-head">
+                <strong>Scan &amp; Pay</strong>
+                <button type="button" class="btn-xs" id="smokeCloseBtn" aria-label="Close QR popup">✕</button>
+              </div>
+              <div class="popover-qr-frame" id="smokeQrTrigger" title="Click for full-screen QR">
+                <img src="assets/smoke-qr.png" alt="Abhishek Roy UPI QR Code" />
+              </div>
+              <span class="popover-note">Click QR for full screen · Any UPI app</span>
+            </div>
+            <button type="button" class="chai-btn smoke-btn" id="smokeBtn" aria-expanded="false" aria-controls="smokePopover">
+              <span class="btn-emoji" aria-hidden="true">🚬</span>
+              <span>Buy me a smoke</span>
+            </button>
+          </div>
+          <a href="https://buymeachai.in/roy_a13" target="_blank" rel="noopener noreferrer" class="chai-btn">
+            <span class="btn-emoji" aria-hidden="true">☕</span>
+            <span>Buy me a chai</span>
+          </a>
+          <a href="https://www.buymeacoffee.com/roy_a13" target="_blank" rel="noopener noreferrer" class="bmc-link">
+            <img
+              src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%F0%9F%8D%BA&slug=roy_a13&button_colour=f5c211&font_colour=000000&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00"
+              alt="Buy me a coffee"
+              height="36"
+            />
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="lightboxModal" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Full-screen QR Preview" hidden>
+      <div class="lightbox-inner">
+        <div class="lightbox-bar">
+          <span>🚬 Buy me a smoke · Scan with any UPI app</span>
+          <button type="button" class="btn-sm" id="lightboxCloseBtn">Close</button>
+        </div>
+        <img id="lightboxImg" src="assets/smoke-qr.png" alt="Abhishek Roy UPI QR Code" />
+      </div>
+    </div>
+
+    <script src="app.js?v=7"></script>
+  </body>
+</html>
