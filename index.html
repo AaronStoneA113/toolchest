@@ -7,7 +7,7 @@
     <title>ToolChest — Fast, Offline Browser Utilities</title>
     <meta
       name="description"
-      content="ToolChest is a curated collection of fast, 100% offline browser tools: OnlyPassport, OnlyFormPrep, OnlyExif, and OnlyUPI. Zero login, zero uploads, zero ads."
+      content="ToolChest is a curated collection of fast, 100% offline browser tools: Précis, OnlyPassport, OnlyFormPrep, OnlyExif, and OnlyUPI. Zero login, zero uploads, zero ads."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://toolchest.pages.dev/" />
@@ -57,7 +57,7 @@
           <div class="hero-copy">
             <span class="hero-kicker">CLIENT-SIDE UTILITY SUITE</span>
             <h1 class="hero-title">
-              Four Sharp Tools.<br />
+              Sharp Tools.<br />
               Zero Server.
             </h1>
             <p class="hero-lead">
@@ -82,20 +82,21 @@
           </div>
 
           <div class="hero-stage">
-            <a href="https://onlypassport.pages.dev/" target="_blank" rel="noopener noreferrer" class="stage-frame" id="stageLink">
+            <a href="https://precis.pages.dev/" target="_blank" rel="noopener noreferrer" class="stage-frame" id="stageLink">
               <div class="stage-viewport">
                 <div class="stage-track" id="stageTrack">
+                  <img src="assets/screens/precis.jpg" width="1280" height="720" alt="Précis local-first resume builder preview" />
                   <img src="assets/screens/onlypassport.jpg" width="1280" height="720" alt="OnlyPassport Studio preview" />
                   <img src="assets/screens/onlyformprep.jpg" width="1280" height="720" alt="OnlyFormPrep Studio preview" />
                   <img src="assets/screens/onlyexif.jpg" width="1280" height="720" alt="OnlyExif preview" />
                   <img src="assets/screens/onlyupi.jpg" width="1280" height="720" alt="OnlyUPI preview" />
-                  <img src="assets/screens/onlypassport.jpg" width="1280" height="720" alt="" aria-hidden="true" />
+                  <img src="assets/screens/precis.jpg" width="1280" height="720" alt="" aria-hidden="true" />
                 </div>
               </div>
               <div class="stage-meta">
                 <div>
-                  <strong id="stageTitle">OnlyPassport Studio</strong>
-                  <span id="stageDesc">300 DPI passport &amp; visa print sheets</span>
+                  <strong id="stageTitle">Précis</strong>
+                  <span id="stageDesc">Local-first editorial resume builder &amp; ATS matcher</span>
                 </div>
                 <span class="pill-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
               </div>
@@ -144,20 +145,20 @@
       <section class="tools-section" id="tools">
         <div class="container directory-split">
           <aside class="directory-sticky">
-            <span class="eyebrow">DIRECTORY · 04 LIVE TOOLS</span>
+            <span class="eyebrow">DIRECTORY · LIVE TOOLS</span>
             <h2 class="section-title">Everything in the Chest</h2>
             <p class="dir-sub">
-              Pick a category or search by task—passport sheets, KB limits, EXIF stripping, or UPI standees.
+              Pick a category or search by task—resumes, passport sheets, KB limits, EXIF stripping, or UPI standees.
             </p>
             <input
               type="search"
               id="toolSearch"
               class="search-input"
-              placeholder="Search (passport, pdf, exif, upi)..."
+              placeholder="Search (resume, passport, pdf, exif, upi)..."
               aria-label="Search tools"
             />
             <div class="filter-pills" role="group" aria-label="Filter tools by category">
-              <button type="button" class="filter-btn active" data-cat="all">All (4)</button>
+              <button type="button" class="filter-btn active" data-cat="all">All (5)</button>
               <button type="button" class="filter-btn" data-cat="images">Images &amp; Print</button>
               <button type="button" class="filter-btn" data-cat="docs">Documents</button>
               <button type="button" class="filter-btn" data-cat="privacy">Privacy</button>
@@ -166,6 +167,29 @@
           </aside>
 
           <div class="tools-list" id="toolsGrid">
+            <article class="tool-row" data-cat="docs" data-keywords="precis resume cv dossier ats pdf yaml json tailor">
+              <div class="tool-shot">
+                <img src="assets/screens/precis.jpg" width="1280" height="720" alt="Précis local-first resume builder preview" loading="lazy" />
+                <span class="shot-badge">LOCAL-FIRST · PDF</span>
+              </div>
+              <div class="tool-body">
+                <div class="tool-head">
+                  <h3>Précis</h3>
+                  <span class="tool-tag">Documents</span>
+                </div>
+                <p>
+                  Local-first editorial resume builder inspired by AienTech/dossier. Edit multiple variants in IndexedDB, import PDF/JSON/YAML, match ATS keywords, and print crisp PDFs.
+                </p>
+                <div class="tool-actions">
+                  <a href="https://precis.pages.dev/" target="_blank" rel="noopener noreferrer" class="pill-cta">
+                    <span>Launch Tool</span>
+                    <span class="pill-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+                  </a>
+                  <a href="https://github.com/AienTech/dossier" target="_blank" rel="noopener noreferrer" class="text-link">Inspired by dossier</a>
+                </div>
+              </div>
+            </article>
+
             <article class="tool-row" data-cat="images" data-keywords="passport photo visa 300 dpi print a4 4x6 crop">
               <div class="tool-shot">
                 <img src="assets/screens/onlypassport.jpg" width="1280" height="720" alt="OnlyPassport Studio preview" loading="lazy" />
@@ -231,6 +255,29 @@
                     <span class="pill-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
                   </a>
                   <a href="https://github.com/AaronStoneA113/onlyexif" target="_blank" rel="noopener noreferrer" class="text-link">Source</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="tool-row" data-cat="privacy images" data-keywords="frame photo border shadow redact blur pixelate screenshot">
+              <div class="tool-shot">
+                <img src="assets/screens/onlyexif.jpg" width="1280" height="720" alt="OnlyFrame photo framing and redaction preview" loading="lazy" />
+                <span class="shot-badge">FRAME · REDACT</span>
+              </div>
+              <div class="tool-body">
+                <div class="tool-head">
+                  <h3>OnlyFrame</h3>
+                  <span class="tool-tag">Images</span>
+                </div>
+                <p>
+                  Frame photos with custom backgrounds, padding, rounded corners, and shadows, or blur/pixelate/redact sensitive screenshot areas locally.
+                </p>
+                <div class="tool-actions">
+                  <a href="https://onlyframe.pages.dev/" target="_blank" rel="noopener noreferrer" class="pill-cta">
+                    <span>Launch Tool</span>
+                    <span class="pill-arrow" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+                  </a>
+                  <a href="https://github.com/AaronStoneA113/onlyframe" target="_blank" rel="noopener noreferrer" class="text-link">Source</a>
                 </div>
               </div>
             </article>
