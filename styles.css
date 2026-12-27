@@ -311,13 +311,13 @@ body {
 
 .stage-track {
   display: flex;
-  width: 500%;
+  width: 600%;
   height: 100%;
   transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .stage-track img {
-  width: 20%;
+  width: 16.6667%;
   height: 100%;
   object-fit: cover;
   display: block;

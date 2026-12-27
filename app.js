@@ -13,6 +13,11 @@
   // Hero Auto-Scrolling Stage Carousel
   const STAGE_TOOLS = [
     {
+      title: "Précis",
+      desc: "Local-first editorial resume builder & ATS matcher",
+      url: "https://precis.pages.dev/",
+    },
+    {
       title: "OnlyPassport Studio",
       desc: "300 DPI passport & visa print sheets",
       url: "https://onlypassport.pages.dev/",
@@ -49,7 +54,7 @@
       if (stagePaused) return;
       stageIdx++;
       stageTrack.style.transition = "transform 0.65s cubic-bezier(0.22, 1, 0.36, 1)";
-      stageTrack.style.transform = `translate3d(-${stageIdx * 20}%, 0, 0)`;
+      stageTrack.style.transform = `translate3d(-${stageIdx * (100 / 6)}%, 0, 0)`;
       updateStageMeta(stageIdx);
       if (stageIdx === STAGE_TOOLS.length) {
         setTimeout(() => {
