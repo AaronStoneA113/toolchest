@@ -33,6 +33,11 @@
       url: "https://onlyexif.pages.dev/",
     },
     {
+      title: "OnlyFrame",
+      desc: "Photo framing, custom backgrounds & screenshot redaction",
+      url: "https://onlyframe.pages.dev/",
+    },
+    {
       title: "OnlyUPI",
       desc: "NPCI UPI cards, custom amounts & A4 standees",
       url: "https://onlyupi.pages.dev/",
@@ -54,7 +59,7 @@
       if (stagePaused) return;
       stageIdx++;
       stageTrack.style.transition = "transform 0.65s cubic-bezier(0.22, 1, 0.36, 1)";
-      stageTrack.style.transform = `translate3d(-${stageIdx * (100 / 6)}%, 0, 0)`;
+      stageTrack.style.transform = `translate3d(-${stageIdx * (100 / 7)}%, 0, 0)`;
       updateStageMeta(stageIdx);
       if (stageIdx === STAGE_TOOLS.length) {
         setTimeout(() => {
