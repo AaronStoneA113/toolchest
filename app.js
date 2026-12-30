@@ -42,6 +42,11 @@
       desc: "NPCI UPI cards, custom amounts & A4 standees",
       url: "https://onlyupi.pages.dev/",
     },
+    {
+      title: "ChartDeck",
+      desc: "CSV & table charts, KPI cards, PNG & SVG export",
+      url: "https://chartdeck.pages.dev/",
+    },
   ];
 
   let stageIdx = 0;
@@ -59,7 +64,7 @@
       if (stagePaused) return;
       stageIdx++;
       stageTrack.style.transition = "transform 0.65s cubic-bezier(0.22, 1, 0.36, 1)";
-      stageTrack.style.transform = `translate3d(-${stageIdx * (100 / 7)}%, 0, 0)`;
+      stageTrack.style.transform = `translate3d(-${stageIdx * (100 / 8)}%, 0, 0)`;
       updateStageMeta(stageIdx);
       if (stageIdx === STAGE_TOOLS.length) {
         setTimeout(() => {
